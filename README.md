@@ -1,64 +1,48 @@
-<h1 align="center">Olá, eu sou o Luiz Gustavo 👋</h1>
-
-<h3 align="center">Desenvolvedor Fullstack Jr. • Web + IA</h3>
+<h1 align="center">Luiz Gustavo Bachini Brantes</h1>
 
 <p align="center">
-  Desenvolvo sistemas web robustos e integro inteligência artificial em processos de negócio.<br>
-  Foco em qualidade, desempenho e entregas que geram resultado real.
+  <b>Web developer · Automation engineer</b><br>
+  Nova Friburgo, RJ · atualmente na <a href="https://wx3.com.br/">WX3</a>
 </p>
 
 <p align="center">
-  <a href="https://gustavobachini.github.io/MeuPortfolio/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="mailto:gutobrantes@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://instagram.com/bachini_luiz"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://gustavobachini.github.io/MeuPortfolio/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-4D8C30?style=for-the-badge&logo=googlechrome&logoColor=0D0D0D" alt="Portfólio" /></a>
+  <a href="mailto:gutobrantes@gmail.com"><img src="https://img.shields.io/badge/E--mail-1E401D?style=for-the-badge&logo=gmail&logoColor=F2F2F2" alt="E-mail" /></a>
+  <a href="https://wa.me/5522999528011"><img src="https://img.shields.io/badge/WhatsApp-192618?style=for-the-badge&logo=whatsapp&logoColor=F2F2F2" alt="WhatsApp" /></a>
+  <a href="https://instagram.com/bachini_luiz"><img src="https://img.shields.io/badge/Instagram-192618?style=for-the-badge&logo=instagram&logoColor=F2F2F2" alt="Instagram" /></a>
 </p>
 
 ---
 
-### 🚀 Sobre mim
+### Sobre mim
 
-- 📍 Nova Friburgo, RJ — Brasil
-- 💼 4+ anos de estudos • 7+ projetos entregues • 6 stacks dominadas
-- 🧠 Especialista em APIs REST, backend e integração de IA (RAG, agentes autônomos, prompt engineering)
-- ✅ Disponível para novos projetos
+Trabalho com **automação**: crio robôs de navegador com **Playwright** e fluxos com **n8n** que tiram o trabalho repetitivo do caminho. Hoje coloco isso em prática na **WX3**, especialista em e-commerce de moda.
 
-### 🛠️ Stack principal
+Tenho base em HTML, CSS, JavaScript, Git e Docker, e estou dando os primeiros passos em SEO e anúncios.
 
-<p align="left">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white" />
-</p>
+### Habilidades
 
-### 💡 Especialidades
+| Nível | Tecnologias |
+| --- | --- |
+| Avançado | Playwright, n8n |
+| Base | HTML, CSS, JavaScript, Git, Docker |
+| Iniciando | SEO, anúncios |
 
-- 🔗 APIs REST & Backend
-- 🤖 Inteligência Artificial (RAG, agentes autônomos, prompt engineering)
-- 🗄️ Banco de Dados (modelagem, otimização de queries)
-- ⚙️ Automação de fluxos com Python
-- 🎨 Frontend responsivo com Next.js/React
+### Projetos
 
-### 📌 Projetos em destaque
+| Projeto | O que é | Stack |
+| --- | --- | --- |
+| [Margify](https://github.com/GustavoBachini/margify) | Gestão de estoque, vendas e lucro para pequenos comerciantes | Next.js, TypeScript, Supabase |
+| [TrocaEntrada](https://github.com/GustavoBachini/TrocaEntrada) | Troca a entrada do monitor (HDMI/DisplayPort) por atalho de teclado ou pelo ícone na bandeja | C#, Win32 |
+| GT Vertex | Sistema de vendas com dashboard em tempo real e integração com WhatsApp Business | Privado |
+| [Bikcraft](https://github.com/GustavoBachini/Bikcraft) | Site de bicicletas elétricas com seis páginas | HTML, CSS |
+| [MiniBikcraft](https://github.com/GustavoBachini/MiniBikcraft) | Landing page com a identidade visual da Bikcraft | HTML, CSS |
 
-| Projeto | Descrição |
-|---|---|
-| 🛒 **Sistema de Vendas GT Vertex** | Dashboard em tempo real, controle de pedidos e integração com WhatsApp Business |
-| 🚲 **Bikecraft** | Projeto de estudo em HTML/CSS focado em responsividade e fidelidade visual |
+### Jornada
 
-> Veja todos os projetos e detalhes no meu **[portfólio completo](https://gustavobachini.github.io/MeuPortfolio/)**.
+- **2023** — primeiro contato com programação na escola
+- **2024** — aprofundamento nos estudos por conta própria
+- **2025** — cursos da Origamid (HTML e CSS, UI Design) e primeiros projetos publicados
+- **2026** — certificados concluídos, Margify e foco em automação; hoje na WX3
 
----
-
-<p align="center">
-  📫 <a href="mailto:gutobrantes@gmail.com">gutobrantes@gmail.com</a> &nbsp;•&nbsp;
-  💬 WhatsApp: +55 22 99952-8011 &nbsp;•&nbsp;
-  📷 <a href="https://instagram.com/bachini_luiz">@bachini_luiz</a>
-</p>
+> Mais detalhes, imagens e a jornada completa no **[portfólio](https://gustavobachini.github.io/MeuPortfolio/)**.
